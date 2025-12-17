@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: productservice
+  profiles:
+    active: local2test
+
+  cloud:
+    config:
+      enabled: true
+      uri: http://localhost:8888
+      profile: local2test
+      name: productservice
